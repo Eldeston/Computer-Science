@@ -1,0 +1,209 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+        <link rel="stylesheet" href="../css/style.css">
+        <link rel="manifest" href="../manifest.json">
+
+        <title>Student Profile</title>
+    </head>
+
+    <body>
+        <div class="container">
+            <div class="top-nav">
+                <button id="backToPlannerBtn" class="secondary-btn" type="button">
+                    ← Back to Planner
+                </button>
+                <button id="logoutBtn" class="secondary-btn" type="button">
+                    Logout
+                </button>
+            </div>
+
+            <h1>Student Profile</h1>
+
+            <section class="profile-summary-card" aria-label="Profile overview">
+                <div class="profile-summary-header">
+                    <div>
+                        <h2 id="summaryName">Loading profile...</h2>
+                        <p id="summaryEmail" class="muted-text"></p>
+                    </div>
+                    <div class="clock-badge">
+                        <span id="summaryTime" class="clock-time">--:--:--</span>
+                        <span id="summaryTimezone" class="muted-text">UTC</span>
+                    </div>
+                </div>
+                <p id="summaryLocation" class="location-pill">Location not set</p>
+            </section>
+
+            <form id="profileForm">
+                <fieldset class="form-section">
+                    <legend>Personal Details</legend>
+
+                    <div class="rowContainer responsive-row">
+                        <label class="field-group">
+                            <span>First Name</span>
+                            <input type="text" id="firstName" name="firstName" autocomplete="given-name" required>
+                        </label>
+                        <label class="field-group">
+                            <span>Last Name</span>
+                            <input type="text" id="lastName" name="lastName" autocomplete="family-name" required>
+                        </label>
+                    </div>
+
+                    <div class="rowContainer responsive-row">
+                        <label class="field-group">
+                            <span>School Email</span>
+                            <input type="email" id="email" name="email" autocomplete="email" required>
+                        </label>
+                        <label class="field-group">
+                            <span>Gender</span>
+                            <select id="gender" name="gender" required>
+                                <option value="Male">Male</option>
+                                <option value="Female">Female</option>
+                                <option value="Prefer not to say">Prefer not to say</option>
+                            </select>
+                        </label>
+                    </div>
+
+                    <label class="field-group">
+                        <span>Major / Program (Optional)</span>
+                        <input type="text" id="major" name="major" placeholder="e.g. Computer Science">
+                    </label>
+
+                    <label class="field-group">
+                        <span>Student Bio (Optional)</span>
+                        <textarea id="bio" name="bio" rows="3" placeholder="Share study interests, campus, or goals..."></textarea>
+                    </label>
+                </fieldset>
+
+                <fieldset class="form-section">
+                    <legend>Timezone Settings</legend>
+
+                    <div class="rowContainer responsive-row">
+                        <label class="field-group">
+                            <span>Filter Timezones</span>
+                            <input type="text" id="timezoneFilter" placeholder="Search e.g. Sydney, Dubai, New_York...">
+                        </label>
+                        <label class="field-group">
+                            <span>Selected Timezone</span>
+                            <select id="timezone" name="timezone" required></select>
+                        </label>
+                    </div>
+
+                    <div class="rowContainer align-center">
+                        <button id="detectTimezoneBtn" class="secondary-btn" type="button">
+                            Detect Browser Timezone
+                        </button>
+                        <span id="timezonePreview" class="muted-text"></span>
+                    </div>
+                </fieldset>
+
+                <fieldset class="form-section">
+                    <legend>Location Features</legend>
+
+                    <div class="rowContainer responsive-row">
+                        <input type="text" id="locationSearchInput" placeholder="Search city, campus, or address...">
+                        <button id="searchLocationBtn" class="secondary-btn" type="button">
+                            Find Location
+                        </button>
+                    </div>
+
+                    <div class="rowContainer wrap-row">
+                        <button id="detectLocationBtn" class="add-btn" type="button">
+                            Use Current Location
+                        </button>
+                        <button id="clearLocationBtn" class="secondary-btn" type="button">
+                            Clear Location
+                        </button>
+                    </div>
+
+                    <p id="locationStatus" class="muted-text"></p>
+
+                    <div class="rowContainer responsive-row">
+                        <label class="field-group">
+                            <span>City</span>
+                            <input type="text" id="city" name="city" placeholder="City">
+                        </label>
+                        <label class="field-group">
+                            <span>State / Region</span>
+                            <input type="text" id="state" name="state" placeholder="State or Region">
+                        </label>
+                    </div>
+
+                    <div class="rowContainer responsive-row">
+                        <label class="field-group">
+                            <span>Country</span>
+                            <input type="text" id="country" name="country" placeholder="Country">
+                        </label>
+                        <label class="field-group">
+                            <span>Campus / Address</span>
+                            <input type="text" id="address" name="address" placeholder="Campus or street address">
+                        </label>
+                    </div>
+
+                    <div class="rowContainer responsive-row">
+                        <label class="field-group">
+                            <span>Latitude</span>
+                            <input type="number" step="any" id="latitude" name="latitude" placeholder="-90 to 90">
+                        </label>
+                        <label class="field-group">
+                            <span>Longitude</span>
+                            <input type="number" step="any" id="longitude" name="longitude" placeholder="-180 to 180">
+                        </label>
+                    </div>
+
+                    <div id="mapPreviewContainer" class="map-preview hidden">
+                        <iframe
+                            id="mapFrame"
+                            title="Student location map preview"
+                            loading="lazy"
+                            referrerpolicy="no-referrer-when-downgrade"
+                        ></iframe>
+                        <div class="map-footer">
+                            <span id="coordsText" class="muted-text"></span>
+                            <a id="openMapLink" href="#" target="_blank" rel="noopener noreferrer">
+                                Open in OpenStreetMap ↗
+                            </a>
+                        </div>
+                    </div>
+                </fieldset>
+
+                <fieldset class="form-section">
+                    <legend>Change Password (Optional)</legend>
+
+                    <label class="field-group">
+                        <span>Current Password</span>
+                        <input type="password" id="currentPassword" autocomplete="current-password" placeholder="Required only if changing password">
+                    </label>
+
+                    <div class="rowContainer responsive-row">
+                        <label class="field-group">
+                            <span>New Password</span>
+                            <input type="password" id="newPassword" autocomplete="new-password" placeholder="At least 8 characters">
+                        </label>
+                        <label class="field-group">
+                            <span>Confirm New Password</span>
+                            <input type="password" id="confirmNewPassword" autocomplete="new-password" placeholder="Confirm new password">
+                        </label>
+                    </div>
+
+                    <label id="showPasswordLabel" class="rowContainer">
+                        Show Passwords
+                        <input type="checkbox" id="showPassword">
+                    </label>
+                </fieldset>
+
+                <button class="add-btn" type="submit" id="saveProfileBtn">
+                    Save Profile Changes
+                </button>
+            </form>
+
+            <p id="message"></p>
+        </div>
+
+        <script type="module" src="../js/profile.js"></script>
+        <script type="module" src="../js/register-sw.js"></script>
+    </body>
+</html>

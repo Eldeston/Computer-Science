@@ -1,10 +1,10 @@
 ---
 name: json-canvas
-description: Create and edit JSON Canvas (.canvas) files with valid nodes, edges, groups, colors, layout, IDs, and referential integrity. Use for Obsidian Canvas files, visual maps, flowcharts, project boards, or any request involving the JSON Canvas format.
+description: Create and edit JSON Canvas (.canvas) files with valid text, file, link, and group nodes, edges, colors, layout, and IDs, including file cards that show one section or block of a note (subpath). Load before writing or changing any .canvas file, or for Obsidian Canvas boards, visual maps, flowcharts, or any request involving the JSON Canvas format.
 license: MIT
 metadata:
   copilot-enabled-agents: opencode, claude, codex
-  copilot-builtin-version: "1"
+  copilot-builtin-version: "4"
   copilot-upstream-revision: "a1dc48e68138490d522c04cbf5822214c6eb1202"
 ---
 
@@ -90,7 +90,7 @@ grid when creating a new layout.
 - Sides, ends, and colors use allowed values.
 - Nodes do not unintentionally overlap and group children sit inside bounds.
 
-Read [Examples](Copilot/skills/json-canvas/references/EXAMPLES.md) for complete connected and grouped
+Read [Examples](references/EXAMPLES.md) for complete connected and grouped
 canvases.
 
 ## Attribution

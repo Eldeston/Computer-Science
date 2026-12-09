@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+        <link rel="stylesheet" href="../css/style.css">
+        <link rel="manifest" href="../manifest.json">
+
+        <title>Student Task Planner</title>
+    </head>
+    
+    <body>
+        <div class="container">
+            <div class="top-nav">
+                <button id="profileBtn" class="secondary-btn" type="button">
+                    Edit Profile
+                </button>
+                <button id="logoutBtn" class="secondary-btn" type="button">
+                    Logout
+                </button>
+            </div>
+
+            <section class="profile-summary-card" aria-label="Student profile summary">
+                <div class="profile-summary-header">
+                    <div>
+                        <h2 id="studentGreeting">Student Task Planner</h2>
+                        <p id="studentLocation" class="muted-text">Location not set</p>
+                    </div>
+                    <div class="clock-badge">
+                        <span id="localClock" class="clock-time">--:--:--</span>
+                        <span id="studentTimezone" class="muted-text">UTC</span>
+                    </div>
+                </div>
+                <div class="rowContainer wrap-row">
+                    <button id="quickLocateBtn" class="secondary-btn" type="button">
+                        Update Current Location
+                    </button>
+                    <span id="quickLocateStatus" class="muted-text"></span>
+                </div>
+            </section>
+            
+            <h1>My Tasks</h1>
+
+            <form id="taskForm">
+                <div class="rowContainer">
+                    <input id="taskInput" placeholder="Enter a task" required>
+                    <button class="add-btn" type="submit">Add Task</button>
+                </div>
+            </form>
+
+            <ul id="taskList"></ul>
+
+            <div class="planner-actions">
+                <button id="syncBtn" class="secondary-btn" type="button">
+                    Sync
+                </button>
+            </div>
+        </div>
+    </body>
+
+    <script type="module" src="../js/planner.js"></script>
+    <script type="module" src="../js/register-sw.js"></script>
+</html>
