@@ -1,6 +1,6 @@
 # Mobile Application Development
 
-[← Archive Index](../Moodle%20Archive%20Index.md) · [Open Course on Moodle](https://lms.uca.feuc.ae/course/view.php?id=30)
+[← Archive Index](../README.md) · [Open Course on Moodle](https://lms.uca.feuc.ae/course/view.php?id=30)
 
 > [!NOTE]
 > *No course description was provided on Moodle.*

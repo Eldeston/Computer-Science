@@ -1,6 +1,6 @@
 # Artificial Intelligence for Creativity
 
-[← Archive Index](../Moodle%20Archive%20Index.md) · [Open Course on Moodle](https://lms.uca.feuc.ae/course/view.php?id=29)
+[← Archive Index](../README.md) · [Open Course on Moodle](https://lms.uca.feuc.ae/course/view.php?id=29)
 
 > [!NOTE]
 > *No course description was provided on Moodle.*
