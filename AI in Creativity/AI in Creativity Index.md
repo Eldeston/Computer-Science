@@ -1,6 +1,6 @@
 # Artificial Intelligence for Creativity
 
-[← Archive Index](../README.md) · [Open Course on Moodle](https://lms.uca.feuc.ae/course/view.php?id=29)
+[← Archive Index](../Moodle%20Archive%20Index.md) · [Open Course on Moodle](https://lms.uca.feuc.ae/course/view.php?id=29)
 
 > [!NOTE]
 > *No course description was provided on Moodle.*
@@ -34,6 +34,7 @@
 | 10 | [Week 6](Week%2006/Week%2006%20Index.md) | 7 | [Open](https://lms.uca.feuc.ae/course/section.php?id=520) |
 | 11 | [Week 7:Computer Vision](Week%2007/Week%2007%20Index.md) | 5 | [Open](https://lms.uca.feuc.ae/course/section.php?id=522) |
 | 12 | [Week 08 Detection and Pose](Week%2008/Week%2008%20Index.md) | 4 | [Open](https://lms.uca.feuc.ae/course/section.php?id=521) |
+
 ---
 
 ## My Work & Assessments

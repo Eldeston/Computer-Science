@@ -24,6 +24,7 @@
 ### External Links
 
 - [Progressive Web Apps vs. Native Apps: The Future of Mobile](Progressive%20Web%20Apps%20vs.%20Native%20Apps%20-%20The%20Future%20of%20Mobile.url)
+
 ---
 
 ## My Work

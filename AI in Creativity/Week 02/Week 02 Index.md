@@ -50,6 +50,7 @@ This week you will learn to read numbers and rewrite them. You will use function
 - [W02_D_Broken_Notebook_Challenge.ipynb](Tutorial/W02%20-%20D%20Broken%20Notebook%20Challenge.ipynb) · *12 Oct 2026*
 - [W02_D_Handout4_Code_Clinic_Pack.docx](Tutorial/W02%20D%20Handout4%20Code%20Clinic%20Pack.docx) · *12 Oct 2026*
 - [W02_D_Handout4_Code_Clinic_Pack.pdf](Tutorial/W02%20D%20Handout4%20Code%20Clinic%20Pack.pdf) · *12 Oct 2026*
+
 ---
 
 ## My Work

@@ -19,6 +19,7 @@
 
 - [Week_2_Mobile_Application_Development.pptx](Week%202%20Mobile%20Application%20Development.pptx) · *17 Oct 2026*
 - [Lecture slide 2 — Description](Lecture%20slide%202%20-%20Description.md)
+
 ---
 
 ## My Work
