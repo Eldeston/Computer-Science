@@ -137,10 +137,10 @@ The anticipated outcomes of the application are to:
 > Layout prototype is designed in Figma. Further development will continue using the same design application and use it as the main reference.
 ## Initial Interface Designs
 
-| Stylesheet Prototype | Mobile Prototype Layout |
-| -------------------- | ----------------------- |
-| ![](Stylesheet.png)  | ![](Phone%20Layout.png) |
+| Stylesheet Prototype       | Mobile Prototype Layout        |
+| -------------------------- | ------------------------------ |
+| ![](assets/Stylesheet.png) | ![](assets/Phone%20Layout.png) |
 
-| Desktop Prototype Layout  |
-| ------------------------- |
-| ![](Desktop%20Layout.png) |
+| Desktop Prototype Layout         |
+| -------------------------------- |
+| ![](assets/Desktop%20Layout.png) |
