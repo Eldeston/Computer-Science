@@ -1,3 +1,6 @@
 [submodule "AI in Creativity/Assessments/PotholeGrade"]
 	path = AI in Creativity/Assessments/PotholeGrade
 	url = https://github.com/Eldeston/PotholeGrade.git
+[submodule "Mobile Web Development/Assessments/MarkCog-Collab"]
+	path = Mobile Web Development/Assessments/MarkCog-Collab
+	url = https://github.com/Eldeston/MarkCog-Collab.git
