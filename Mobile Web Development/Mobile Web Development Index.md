@@ -41,7 +41,7 @@
 
 ## My Work (PWA Activities & Assessments)
 
-- **Assessments:** [Deliverable 1 — Project Proposal](Assessments/Mobile%20Development%20Deliverable%201.md) · [Final Assessment Brief](Assessments/Final%20Assessment/Final%20Assessment%20Index.md)
+- **Assessments:** [Final Project PWA Repo](Assessments/Final%20Project/README.md) · [Deliverable 1 — Project Proposal](Assessments/Mobile%20Development%20Deliverable%201.md) · [Final Assessment Brief](Assessments/Final%20Assessment/Final%20Assessment%20Index.md)
 - **Weekly PWA Activities:**
   - `Activity 1/` — [package.json](Activity%201/package.json) · [index.js](Activity%201/index.js) *(Week 01: Basic Express PWA + Service Worker)*
   - `Activity 2/` — [package.json](Activity%202/package.json) · [index.js](Activity%202/index.js) *(Week 02: Login UI + SW registration)*

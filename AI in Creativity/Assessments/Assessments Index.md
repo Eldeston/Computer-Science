@@ -33,8 +33,9 @@
 
 ## My Work (Assessments & Research Papers)
 
-- [Assessment 1 - R&D Document Project Proposal.md](Assessment%201%20-%20R&D%20Document%20Project%20Proposal.md)
-- [Potholes & Road Damage Detection.ipynb](Potholes%20&%20Road%20Damage%20Detection.ipynb)
-- [Potholes & Road Damage Detection.docx](Potholes%20&%20Road%20Damage%20Detection.docx)
+- **Standalone Project Repo:** [PotholeGrade README](PotholeGrade/README.md)
+- [Assessment 1 - R&D Document Project Proposal.md](PotholeGrade/Assessment%201%20-%20R&D%20Document%20Project%20Proposal.md)
+- [Potholes & Road Damage Detection.ipynb](PotholeGrade/Potholes%20&%20Road%20Damage%20Detection.ipynb)
+- [Potholes & Road Damage Detection.docx](PotholeGrade/Potholes%20&%20Road%20Damage%20Detection.docx)
 - **Weekly Submissions:** [Weekly Submissions Index](Weekly%20Submissions/Weekly%20Submissions%20Index.md)
-- **Research Papers (12 PDFs):** located in `Research Papers/`
+- **Research Papers (12 PDFs):** located in `PotholeGrade/Research Papers/`

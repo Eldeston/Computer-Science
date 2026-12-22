@@ -3,13 +3,13 @@
 ## Priority 1 — AI Creativity Portfolio
 - Due: 9 January 2027, 23:59 UAE time
 - [ ] Review the full Task 1 and Task 2 briefs ([Assessments Index](AI%20in%20Creativity/Assessments/Assessments%20Index.md))
-- [ ] Draft the 2,500-word Research and Development Document (±10%) *(in progress: [Assessment 1](AI%20in%20Creativity/Assessments/Assessment%201%20-%20R&D%20Document%20Project%20Proposal.md) is drafted at ~4,083 words — trim to 2,250–2,750 words & remove `WORKING NOTES`)*
-- [ ] Complete and test the AI notebook/code *(in progress: [Potholes & Road Damage Detection.ipynb](AI%20in%20Creativity/Assessments/Potholes%20&%20Road%20Damage%20Detection.ipynb) has 48 cells / 18 code cells, 0 executed yet)*
+- [ ] Draft the 2,500-word Research and Development Document (±10%) *(in progress: [Assessment 1](AI%20in%20Creativity/Assessments/PotholeGrade/Assessment%201%20-%20R&D%20Document%20Project%20Proposal.md) is drafted at ~4,083 words — trim to 2,250–2,750 words & remove `WORKING NOTES`)*
+- [ ] Complete and test the AI notebook/code *(in progress: [Potholes & Road Damage Detection.ipynb](AI%20in%20Creativity/Assessments/PotholeGrade/Potholes%20&%20Road%20Damage%20Detection.ipynb) has 48 cells / 18 code cells, 0 executed yet)*
 - [ ] Add a clear README with setup and usage instructions
 - [ ] Create the evidence PDF with screenshots, tests and outputs
 - [ ] Record a 6–8 minute video essay
 - [ ] Add the three public Project Links
-- [x] Add the AI Use Declaration and Harvard references *(present in [Assessment 1](AI%20in%20Creativity/Assessments/Assessment%201%20-%20R&D%20Document%20Project%20Proposal.md) alongside 12 curated papers in `Research Papers/`)*
+- [x] Add the AI Use Declaration and Harvard references *(present in [Assessment 1](AI%20in%20Creativity/Assessments/PotholeGrade/Assessment%201%20-%20R&D%20Document%20Project%20Proposal.md) alongside 12 curated papers in `PotholeGrade/Research Papers/`)*
 - [ ] Test every link in an incognito/private window
 - [ ] Submit Task 1 as PDF or DOCX
 - [ ] Submit Task 2 notebook, Python files, README and evidence PDF
