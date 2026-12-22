@@ -1,6 +1,10 @@
 .obsidian/
 .smart-env/
 .copilot/
+.agents/
+.opencode/
+AGENTS.md
+GEMINI.md
 node_modules/
 .env
 .env.*
