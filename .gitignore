@@ -1,1 +1,8 @@
 .obsidian/
+.smart-env/
+.copilot/
+node_modules/
+.env
+.env.*
+!.env.example
+**/*Food_Data*.zip
